@@ -22,7 +22,7 @@ This example use default setting for provisioning that create root resource name
 public void createAE(){
         //AE Resource to be created
         AE ae=new AE();
-        ae.setAEID("1234");
+        ae.setAppID("5678");
         ae.setAppName("1234");
         ae.setOntologyRef("iphone");
         //Request carrying AE to be created.
