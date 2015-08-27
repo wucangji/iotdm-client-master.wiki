@@ -57,6 +57,10 @@ public void createAE(){
 
 ![](https://github.com/wucangji/iotdm-client-master/blob/master/Figure2.png)
 
+![](https://github.com/wucangji/iotdm-client-master/blob/master/Figure6.png)
+
+![](https://github.com/wucangji/iotdm-client-master/blob/master/Figure7.png)
+
 ####Update AE
 ```java
 public void update(){
