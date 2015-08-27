@@ -92,7 +92,7 @@ public void update(){
         System.out.println(exchange.toString());
     }
 ```
-![](Figure3.png)
+![](https://github.com/wucangji/iotdm-client-master/blob/master/Figure3.png)
 
 ####Retrieve AE 
 ```java
